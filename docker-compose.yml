@@ -1,0 +1,14 @@
+services:
+  db:
+    image: mysql
+    container_name: mysql_springboot
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: school
+    ports:
+      - "3306:3306"
+    volumes:
+      - springboot_project:/var/lib/mysql
+
+volumes:
+  springboot_project:
